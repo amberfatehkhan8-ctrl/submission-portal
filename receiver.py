@@ -25,5 +25,5 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    print("Receiver listening on http://localhost:9000/report")
-    HTTPServer(("0.0.0.0", 9000), Handler).serve_forever()
+    print("Receiver listening on http://localhost:5001/report")
+    HTTPServer(("0.0.0.0", 5001), Handler).serve_forever()

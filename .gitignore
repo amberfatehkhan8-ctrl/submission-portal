@@ -3,3 +3,5 @@ __pycache__/
 results.xml
 report.json
 test-report.json
+venv/
+test-report.json

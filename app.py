@@ -7,7 +7,7 @@ submissions = []
 
 def is_valid_url(url):
     p = urlparse(url.strip())
-    return p.scheme in ("http", "https") and "." in p.netloc
+    return False
 
 
 @app.route("/", methods=["GET", "POST"])
